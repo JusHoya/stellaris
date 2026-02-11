@@ -1,0 +1,16 @@
+{
+    "sic_sic_composite": {
+        "name": "sic_sic_composite",
+        "thermal_conductivity": {
+            "type": "polynomial",
+            "coefficients": [50.0, -0.015, 3.0e-6, -8.0e-10],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 1500.0,
+                "unit": "Kelvin"
+            },
+            "reference": "SiC/SiC composite for fusion applications"
+        },
+        "notes": "Silicon carbide composite with good thermal properties and low activation."
+    }
+}

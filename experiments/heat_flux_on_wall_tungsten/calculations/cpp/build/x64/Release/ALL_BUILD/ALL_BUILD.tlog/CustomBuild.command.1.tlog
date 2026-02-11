@@ -1,0 +1,10 @@
+^C:\USERS\HOYER\WORKSPACE\PROJECTS\HOYA_BOX\FUSION_ENERGY\EXPERIMENTS\HEAT_FLUX_ON_WALL_TUNGSTEN\CALCULATIONS\CPP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hoyer/WorkSpace/Projects/Hoya_Box/fusion_energy/experiments/heat_flux_on_wall_tungsten/calculations/cpp -BC:/Users/hoyer/WorkSpace/Projects/Hoya_Box/fusion_energy/experiments/heat_flux_on_wall_tungsten/calculations/cpp/build --check-stamp-file C:/Users/hoyer/WorkSpace/Projects/Hoya_Box/fusion_energy/experiments/heat_flux_on_wall_tungsten/calculations/cpp/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\CMakeFiles\bea682ec5933e93078df256e36a3692e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1B9FD885-0158-37DB-8EB2-247FCE9BF060}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

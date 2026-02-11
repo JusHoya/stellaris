@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\11922a32cd0a6d21c8c2f3751d04206c\pybind11-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\ace736183664d14559a83227464ef1d3\pybind11-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\48d902cf2b29d56152c70a20d9ea768c\pybind11-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\hoyer\WorkSpace\Projects\Hoya_Box\fusion_energy\experiments\heat_flux_on_wall_tungsten\calculations\cpp\build\_deps\pybind11-subbuild\CMakeFiles\pybind11-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E7462C1E-ECF6-3E73-8E98-213CCB7C1C70}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

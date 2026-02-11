@@ -1,0 +1,30 @@
+{
+    "ferritic_martensitic_steel": {
+        "name": "ferritic_martensitic_steel",
+        "thermal_conductivity": {
+            "type": "polynomial",
+            "coefficients": [30.0, -0.01, 2.0e-6, -5.0e-10],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 1000.0,
+                "unit": "Kelvin"
+            },
+            "reference": "Low-activation ferritic-martensitic steel for fusion applications"
+        },
+        "notes": "Low-activation steel with reduced thermal conductivity compared to tungsten. Suitable for structural components."
+    },
+    "eurofer97": {
+        "name": "eurofer97",
+        "thermal_conductivity": {
+            "type": "polynomial",
+            "coefficients": [28.5, -0.008, 1.5e-6, -3.0e-10],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 900.0,
+                "unit": "Kelvin"
+            },
+            "reference": "EUROFER97 reduced-activation ferritic-martensitic steel"
+        },
+        "notes": "EUROFER97 is a reference material for fusion reactor structural components."
+    }
+}

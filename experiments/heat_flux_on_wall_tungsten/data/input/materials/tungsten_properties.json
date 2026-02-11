@@ -1,0 +1,36 @@
+{
+    "tungsten": {
+        "name": "tungsten",
+        "thermal_conductivity": {
+            "type": "polynomial",
+            "coefficients": [173.0, -0.032, 1.2e-5, -2.0e-9],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 2500.0,
+                "unit": "Kelvin"
+            },
+            "reference": "Typical tungsten thermal conductivity data for fusion applications"
+        },
+        "specific_heat": {
+            "type": "polynomial",
+            "coefficients": [120.0, 0.02, -5.0e-6, 1.0e-9],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 2500.0,
+                "unit": "Kelvin"
+            },
+            "reference": "Tungsten specific heat capacity increases with temperature"
+        },
+        "density": {
+            "type": "polynomial",
+            "coefficients": [19300.0, -0.5, 1.0e-4],
+            "temperature_range": {
+                "min": 300.0,
+                "max": 2500.0,
+                "unit": "Kelvin"
+            },
+            "reference": "Tungsten density decreases slightly with temperature due to thermal expansion"
+        },
+        "notes": "Complete tungsten material properties for fusion applications. Thermal conductivity decreases, specific heat increases, and density decreases with temperature."
+    }
+}

@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&family=Fira+Code&display=swap');
+
+:root {
+    --bg-dark: #0B0C10;
+    --bg-panel: #1F2833;
+    --text-main: #C5C6C7;
+    --cyan: #66FCF1;
+    --cyan-dim: #45A29E;
+    --purple: #BC13FE;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Layout for WeasyPrint */
+@page {
+    size: A4;
+    margin: 2cm;
+    @top-right {
+        content: "HOYA BOX CONFIDENTIAL";
+        font-family: 'Orbitron', sans-serif;
+        font-size: 8pt;
+        color: var(--cyan-dim);
+    }
+    @bottom-left {
+        content: "Melvin Austin Hoyer III | www.linkedin.com/in/melvinahoyeriii";
+        font-family: 'Fira Code', monospace;
+        font-size: 7pt;
+        color: var(--cyan-dim);
+    }
+    @bottom-center {
+        content: counter(page);
+        font-family: 'Fira Code', monospace;
+        color: var(--text-main);
+    }
+}
+
+.document-container {
+    max-width: 100%;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--cyan);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 2rem;
+    break-after: avoid;
+}
+
+h1 { 
+    font-size: 2.5rem; 
+    border-bottom: 2px solid var(--cyan-dim); 
+    padding-bottom: 0.5rem; 
+    text-align: right;
+}
+
+h2 { 
+    font-size: 1.8rem; 
+    border-left: 4px solid var(--purple);
+    padding-left: 1rem;
+    background: linear-gradient(90deg, rgba(188, 19, 254, 0.1) 0%, transparent 100%);
+}
+
+p { margin-bottom: 1.2rem; text-align: justify; }
+
+code { 
+    font-family: 'Fira Code', monospace; 
+    color: var(--cyan); 
+    background: rgba(69, 162, 158, 0.1); 
+    padding: 0.2em 0.4em; 
+    border-radius: 4px; 
+    font-size: 0.9em;
+}
+
+pre { 
+    background: var(--bg-panel); 
+    padding: 1rem; 
+    border: 1px solid var(--cyan-dim); 
+    border-radius: 4px;
+    overflow-x: auto; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+blockquote {
+    border-left: 4px solid var(--cyan);
+    margin: 1.5rem 0;
+    padding: 1rem 2rem;
+    background: rgba(102, 252, 241, 0.05);
+    font-style: italic;
+}
+
+/* Visual Components */
+img { 
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+    margin: 2rem auto;
+    border: 1px solid var(--cyan-dim); 
+    box-shadow: 0 0 20px rgba(102, 252, 241, 0.1); 
+}
+
+figure { 
+    margin: 2rem 0; 
+    page-break-inside: avoid;
+}
+
+figcaption { 
+    color: var(--cyan-dim); 
+    font-family: 'Fira Code', monospace;
+    font-size: 0.8rem; 
+    text-align: center; 
+    margin-top: 0.5rem; 
+    text-transform: uppercase;
+}
+
+/* Callout Box / Sidebar */
+.callout {
+    background: rgba(31, 40, 51, 0.8);
+    border: 1px solid var(--purple);
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.callout::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 4px; height: 100%;
+    background: var(--purple);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.9rem;
+}
+
+th {
+    background-color: var(--bg-panel);
+    color: var(--cyan);
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 2px solid var(--cyan-dim);
+}
+
+td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid rgba(197, 198, 199, 0.2);
+}
+
+tr:nth-child(even) { background-color: rgba(255,255,255,0.02); }
